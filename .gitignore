@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+venv/
+.venv/
+env/
+ENV/
+pip-log.txt
+
+# ML Models (large binary files - regenerate with model_trainer.py)
+models/*.joblib
+models/*.pkl
+models/*.h5
+
+# Data (regenerate with generate_morth_data.py)
+data/morth_accident_data.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
+
+# Streamlit cache
+.streamlit/
+
+# Logs
+*.log
+logs/
+
+# Flutter Android
+surakshamarg-android/.dart_tool/
+surakshamarg-android/.flutter-plugins
+surakshamarg-android/.flutter-plugins-dependencies
+surakshamarg-android/build/
+surakshamarg-android/.packages
+surakshamarg-android/pubspec.lock
+surakshamarg-android/android/.gradle/
+surakshamarg-android/android/local.properties
+surakshamarg-android/android/key.properties
+surakshamarg-android/android/app/google-services.json
+
+# Env
+.env
+.env.local
+*.env
